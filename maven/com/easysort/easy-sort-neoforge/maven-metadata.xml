@@ -3,11 +3,11 @@
   <groupId>com.easysort</groupId>
   <artifactId>easy-sort-neoforge</artifactId>
   <versioning>
-    <latest>1.8.0-beta.5</latest>
-    <release>1.8.0-beta.5</release>
+    <latest>1.8.0-beta.6</latest>
+    <release>1.8.0-beta.6</release>
     <versions>
-      <version>1.8.0-beta.5</version>
+      <version>1.8.0-beta.6</version>
     </versions>
-    <lastUpdated>20261221223742</lastUpdated>
+    <lastUpdated>20261221231737</lastUpdated>
   </versioning>
 </metadata>
